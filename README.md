@@ -1,6 +1,7 @@
 [README.md](https://github.com/user-attachments/files/36035723/README.md)
 # E-Commerce Sales Analysis | Python, Excel, SQL, Power BI and AI
-<img width="1320" height="748" alt="image" src="https://github.com/user-attachments/assets/e268e9cb-04a4-4d91-9cdc-acb8be63ca1d" />
+<img width="1326" height="746" alt="image" src="https://github.com/user-attachments/assets/f46f0be2-c7ed-4628-ba40-0d38d1379d31" />
+
 
 An end-to-end data analytics project that turns a messy e-commerce orders file into business answers. I cleaned the data in **Python**, analysed it in **Excel**, answered the business problems with **SQL (PostgreSQL)**, built an interactive **Power BI** dashboard, and used **AI** to dig deeper into where the business loses money.
 
